@@ -2,8 +2,22 @@
 import T from "@/components/T.astro";
 import { yearsOfExperience } from "@/utils/career";
 
-const stackPrimary = ["React", "TypeScript", "Java", "Spring Boot", "PostgreSQL"];
-const stackSecondary = ["Go", "Docker","OAuth2", "JWT", "Redux Toolkit", "Liquibase", "CI/CD"];
+// Dos grupos a propósito: lo que uso en el trabajo y lo que respalda el código de la sección
+// de proyectos. Si una tecnología está en los dos, aparece en los dos.
+const stackWork = [
+	"Java",
+	"Spring Boot",
+	"React",
+	"TypeScript",
+	"PostgreSQL",
+	"Redux Toolkit",
+	"Liquibase",
+	"OAuth2",
+	"JWT",
+	"Docker",
+	"CI/CD",
+];
+const stackProjects = ["Go", "PostgreSQL", "React", "TypeScript", "Astro"];
 const years = yearsOfExperience();
 const timeline = ["lks", "intern", "fs", "edu"] as const;
 ---
@@ -26,15 +40,15 @@ const timeline = ["lks", "intern", "fs", "edu"] as const;
 
 				<div class="about-stack">
 					<div class="stack-group">
-						<span class="stack-label"><T k="about.stackPrimary" /></span>
+						<span class="stack-label"><T k="about.stackWork" /></span>
 						<div class="tags">
-							{stackPrimary.map((t) => <span>{t}</span>)}
+							{stackWork.map((t) => <span>{t}</span>)}
 						</div>
 					</div>
 					<div class="stack-group">
-						<span class="stack-label"><T k="about.stackAlso" /></span>
+						<span class="stack-label"><T k="about.stackProjects" /></span>
 						<div class="tags">
-							{stackSecondary.map((t) => <span>{t}</span>)}
+							{stackProjects.map((t) => <span>{t}</span>)}
 						</div>
 					</div>
 				</div>

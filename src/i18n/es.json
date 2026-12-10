@@ -23,8 +23,8 @@
 		"quote": "En LKS NEXT desarrollo y mantengo aplicaciones en producción para instituciones públicas, y me ocupo de <em>todo el ciclo</em>: modelo de datos, API, interfaz y despliegue.",
 		"bio1": "Graduado en Ingeniería Informática por la <strong>UPV/EHU</strong>. Llevo {years} años en <strong>LKS NEXT</strong>: primero en prácticas, desarrollando mi TFG como producto interno (una aplicación de gestión del conocimiento para generar currículums en licitaciones), y ahora como programador junior.",
 		"bio2": "Antes, en <strong>Formula Student Bizkaia</strong>, desarrollé planificación de trayectorias en Python y ROS2 para el coche autónomo, y fui responsable técnico del evento de simulación en FSUK 2024 (Silverstone).",
-		"stackPrimary": "Stack principal",
-		"stackAlso": "Y también",
+		"stackWork": "En producción, en LKS NEXT",
+		"stackProjects": "En mis proyectos",
 		"statYears": "años exp.",
 		"statLangs": "idiomas"
 	},

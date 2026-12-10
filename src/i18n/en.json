@@ -23,8 +23,8 @@
 		"quote": "At LKS NEXT I build and maintain production applications for public institutions, and I work across the <em>whole cycle</em>: data model, API, interface and deployment.",
 		"bio1": "Computer Engineering graduate from <strong>UPV/EHU</strong>. I've been at <strong>LKS NEXT</strong> for {years} years: first as an intern, building my thesis as an internal product (a knowledge-management app that generates CVs for tenders), and now as a junior developer.",
 		"bio2": "Before that, at <strong>Formula Student Bizkaia</strong>, I developed path planning in Python and ROS2 for the autonomous car, and I was technical lead of the simulation event at FSUK 2024 (Silverstone).",
-		"stackPrimary": "Main stack",
-		"stackAlso": "Also",
+		"stackWork": "In production, at LKS NEXT",
+		"stackProjects": "In my projects",
 		"statYears": "yrs exp.",
 		"statLangs": "languages"
 	},
