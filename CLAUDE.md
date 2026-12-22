@@ -123,6 +123,8 @@ eliminaron del tema original (código y dependencias). Si el usuario pide reacti
 
 ## Despliegue
 
+- Dominio propio: `https://unaibermudez.dev` (Cloudflare, configurado en Settings → Pages).
+  `site` en `astro.config.ts` debe coincidir con él. Detalle en `README.md`, "Dominio propio".
 - `astro.config.ts`: `base: "/"` porque el repo de GitHub es `unaibermudez.github.io` (repo de
   usuario, servido en la raíz). Si esto cambia a un repo de proyecto con otro nombre, el
   workflow de `.github/workflows/deploy.yml` detecta el subpath automáticamente vía

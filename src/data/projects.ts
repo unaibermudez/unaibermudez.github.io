@@ -37,7 +37,7 @@ export const projects: Project[] = [
 			en: "My 7-a-side football team's private app: a fantasy game among teammates (budgeted lineup, match predictions, standings) plus real team management (call-ups, car sharing, team fund). Points come straight from the league's official match report, and the match is followed live over SSE.",
 		},
 		stack: ["Go", "PostgreSQL", "OpenAPI", "React", "TanStack Query", "PWA"],
-		site: "https://unaibermudez.github.io/picharreal-fantasy-landing/",
+		site: "https://unaibermudez.dev/picharreal-fantasy-landing/",
 	},
 	{
 		name: "TripMap",
@@ -49,7 +49,7 @@ export const projects: Project[] = [
 		},
 		stack: ["Astro", "React", "TypeScript", "MapLibre GL", "Zustand", "Zod"],
 		github: "https://github.com/unaibermudez/TripMap",
-		demo: "https://unaibermudez.github.io/TripMap/",
+		demo: "https://unaibermudez.dev/TripMap/",
 	},
 	{
 		name: "Commit Drawings",
