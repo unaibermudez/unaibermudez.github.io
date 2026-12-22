@@ -20,7 +20,8 @@ import rehypeExternalLinks from "rehype-external-links";
 import rehypeKatex from "rehype-katex";
 import rehypeUnwrapImages from "rehype-unwrap-images";
 
-// GitHub Pages user site: https://unaibermudez.github.io/
+// GitHub Pages user site with a custom domain: https://unaibermudez.dev/
+// (set in Settings > Pages; unaibermudez.github.io redirects there).
 // Served from the domain root because the repo is named "unaibermudez.github.io".
 // Override with BASE_PATH="/sub/" at build time if this ever moves to a
 // project-site repo served from a subpath instead.
@@ -28,7 +29,7 @@ const BASE_PATH = process.env.BASE_PATH || "/";
 const START_URL = BASE_PATH.endsWith("/") ? BASE_PATH : `${BASE_PATH}/`;
 
 export default defineConfig({
-	site: "https://unaibermudez.github.io",
+	site: "https://unaibermudez.dev",
 	base: BASE_PATH,
 	output: "static",
 	build: {

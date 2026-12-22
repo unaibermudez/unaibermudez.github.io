@@ -243,6 +243,22 @@ que el repositorio se llame **exactamente `unaibermudez.github.io`** — así se
 3. Cada push a `main` dispara el workflow y publica el sitio en
    `https://unaibermudez.github.io/`.
 
+### Dominio propio
+
+Desde el 2026-12-21 el sitio se sirve en **`https://unaibermudez.dev/`**. El dominio está en
+Cloudflare, con estos registros solo DNS (nube gris, sin proxy):
+
+- Cuatro registros `A` de `unaibermudez.dev` a `185.199.108.153`, `185.199.109.153`,
+  `185.199.110.153` y `185.199.111.153`.
+- Un `CNAME` de `www` a `unaibermudez.github.io`.
+
+En **Settings → Pages → Custom domain** está puesto `unaibermudez.dev`, con "Enforce HTTPS".
+Al desplegar con GitHub Actions no hace falta fichero `CNAME` en el repo. `astro.config.ts` usa
+`site: "https://unaibermudez.dev"` para las URLs canónicas, el sitemap y el RSS.
+
+Las páginas de los demás repos (`/TripMap/`, `/picharreal-fantasy-landing/`) pasan a servirse
+también bajo el dominio, y las URLs antiguas de `unaibermudez.github.io` redirigen solas.
+
 ### Sobre el base path
 
 `astro.config.ts` fija `base: "/"` porque el repo es de tipo usuario (`unaibermudez.github.io`),
