@@ -44,8 +44,8 @@ export const projects: Project[] = [
 		year: "2026",
 		art: "route",
 		description: {
-			es: "Visualizador de viajes: un mapa interactivo con la ruta y sus paradas, sincronizado con una línea de tiempo, y cada parada con su texto y sus fotos. Los datos del viaje se validan con Zod en el build, que falla si hay un error; los tramos siguen la carretera real, y lo respaldan 316 tests y pruebas de Playwright en escritorio y móvil.",
-			en: "Trip visualizer: an interactive map with the route and its stops, synced with a timeline, each stop with its own text and photos. Trip data is validated with Zod at build time, and the build fails on any error; legs follow real roads, and it is backed by 316 tests plus Playwright checks on desktop and mobile.",
+			es: "Visualizador de viajes: un mapa interactivo con la ruta y sus paradas, sincronizado con una línea de tiempo, y cada parada con su texto y sus fotos. Los datos del viaje se validan con Zod en el build, que falla si hay un error; los tramos siguen la carretera real, y lo respaldan más de 300 tests y pruebas de Playwright en escritorio y móvil.",
+			en: "Trip visualizer: an interactive map with the route and its stops, synced with a timeline, each stop with its own text and photos. Trip data is validated with Zod at build time, and the build fails on any error; legs follow real roads, and it is backed by more than 300 tests plus Playwright checks on desktop and mobile.",
 		},
 		stack: ["Astro", "React", "TypeScript", "MapLibre GL", "Zustand", "Zod"],
 		github: "https://github.com/unaibermudez/TripMap",
