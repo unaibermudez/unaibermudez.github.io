@@ -1,6 +1,7 @@
 ---
 title: "TripMap: un mapa interactivo para narrar un viaje"
-publishDate: "2026-10-31T19:00:00+01:00"
+publishDate: "2026-08-05T19:00:00+02:00"
+updatedDate: "2026-10-31T12:35:00+01:00"
 description: "Cómo he construido TripMap: Astro con una isla de React, MapLibre, Turf y Zustand, con la ruta generada a partir de las paradas."
 tags: [astro, react, maplibre]
 coverImage:
