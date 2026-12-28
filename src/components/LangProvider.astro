@@ -3,9 +3,16 @@
 <script is:inline>
 	(() => {
 		try {
-			const stored = localStorage.getItem("lang");
-			const browserIsEnglish = (navigator.language || "es").toLowerCase().startsWith("en");
-			const lang = stored === "en" || stored === "es" ? stored : browserIsEnglish ? "en" : "es";
+			// Prioridad: `?lang=` del enlace, el idioma de esta visita, el elegido
+			// con el botón y, por último, el del navegador.
+			const isLang = (value) => value === "en" || value === "es";
+			const fromLink = new URLSearchParams(location.search).get("lang");
+			// El del enlace dura lo que la visita: no pisa el elegido con el botón.
+			if (isLang(fromLink)) sessionStorage.setItem("lang", fromLink);
+			const saved = [fromLink, sessionStorage.getItem("lang"), localStorage.getItem("lang")].find(isLang);
+			// Castellano para quien usa una lengua de España; inglés para el resto.
+			const readsSpanish = /^(es|eu|ca|gl)\b/i.test(navigator.language || "es");
+			const lang = saved ?? (readsSpanish ? "es" : "en");
 			document.documentElement.dataset.lang = lang;
 			document.documentElement.lang = lang === "en" ? "en" : "es-ES";
 		} catch {
@@ -34,7 +41,14 @@
 		syncAriaLabels(newLang);
 		try {
 			localStorage.setItem("lang", newLang);
+			sessionStorage.setItem("lang", newLang);
 		} catch {}
+		// Sin esto, al recargar volvería a mandar el idioma del enlace.
+		const url = new URL(location.href);
+		if (url.searchParams.has("lang")) {
+			url.searchParams.delete("lang");
+			history.replaceState(history.state, "", url);
+		}
 	}
 
 	document.addEventListener("lang-change", (e) => setLang(e.detail.lang));

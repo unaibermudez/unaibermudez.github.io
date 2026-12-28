@@ -172,8 +172,12 @@ El sitio es bilingüe con una particularidad: **una sola URL sirve ambos idiomas
 `/en/...` — el español y el inglés se renderizan a la vez en el HTML, y CSS oculta el que no
 corresponde según el atributo `data-lang` en `<html>`. Un script bloqueante en `<head>`
 (`LangProvider.astro`, igual que hace `ThemeProvider.astro` con el tema) decide el idioma antes
-de la primera pintura — de `localStorage`, o si no hay nada guardado, del idioma del navegador —
-así que no hay parpadeo del idioma incorrecto.
+de la primera pintura, así que no hay parpadeo del idioma incorrecto. Por orden de prioridad:
+
+1. El enlace: `?lang=en` o `?lang=es` en cualquier página. Dura lo que la visita y no cambia el
+   idioma que el visitante hubiera elegido.
+2. El que eligió con el botón, guardado en `localStorage`.
+3. El del navegador: castellano si está en castellano, euskera, catalán o gallego; inglés en el resto.
 
 ### Cómo añadir o cambiar un literal de la interfaz
 
