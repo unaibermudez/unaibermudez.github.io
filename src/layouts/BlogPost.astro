@@ -33,7 +33,7 @@ const authorName = siteConfig.profile?.name ?? siteConfig.author;
 const postUrl = absoluteUrl(`/posts/${pair.slug}/`, Astro.site);
 const socialImage = ogImageOverride ?? `/og-image/${pair.slug}.png`;
 const socialImageAbsolute = absoluteUrl(socialImage, Astro.site);
-const articleDateIso = (updatedDate ?? sharedDate).toISOString();
+const articleDateIso = sharedDate.toISOString();
 
 // <title>/meta description/Schema can't be dual-language in a single
 // document head — Spanish is the site's base language, so it's canonical
